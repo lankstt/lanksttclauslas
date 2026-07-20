@@ -1,0 +1,16 @@
+{
+  "compra_venda": [
+    {
+      "titulo": "Vistoria prévia (sem renúncia a garantias)",
+      "texto": "O COMPRADOR declara ter vistoriado o bem...",
+      "aviso": "⚠️ O comprador não renuncia aos direitos legais..."
+    }
+  ],
+  "locacao": [
+    {
+      "titulo": "Prazo mínimo de vigência",
+      "texto": "O presente contrato terá vigência mínima de 30 meses...",
+      "aviso": "Contratos com prazo inferior a 30 meses perdem a estabilidade legal."
+    }
+  ]
+}
