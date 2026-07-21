@@ -2,15 +2,817 @@
   "compra_venda": [
     {
       "titulo": "Vistoria prévia (sem renúncia a garantias)",
-      "texto": "O COMPRADOR declara ter vistoriado o bem...",
-      "aviso": "⚠️ O comprador não renuncia aos direitos legais..."
+      "texto": "O COMPRADOR declara ter vistoriado o bem e o recebe no estado em que se encontra, sem prejuízo da garantia legal contra vícios ocultos e aparentes que não puderam ser constatados no ato da vistoria.",
+      "aviso": "⚠️ O comprador não renuncia aos direitos legais; apenas confirma que vistoriou o bem. Vícios não aparentes permanecem cobertos."
+    },
+    {
+      "titulo": "Garantia contra vícios ocultos",
+      "texto": "O VENDEDOR responde pelos vícios ocultos existentes no bem, nos termos dos arts. 441 a 446 do Código Civil, pelo prazo de 1 (um) ano a contar da entrega do bem, podendo as partes pactuar prazo maior.",
+      "aviso": "O prazo legal é de 1 ano para bens móveis e imóveis (art. 445, CC). As partes podem estendê‑lo."
+    },
+    {
+      "titulo": "Despesas de transferência",
+      "texto": "Todas as despesas decorrentes da transferência de propriedade, incluindo tributos (ITBI, IPVA, taxas cartorárias) e emolumentos, serão arcadas pelo COMPRADOR, salvo disposição legal em contrário.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Tradição do bem",
+      "texto": "A tradição do bem será simbólica, mediante entrega das chaves/documentos, considerando‑se o COMPRADOR investido na posse a partir desta data, sem prejuízo do registro para bens imóveis.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Prazo para entrega",
+      "texto": "O VENDEDOR se obriga a entregar o bem no prazo de até 15 (quinze) dias corridos a contar da assinatura deste contrato, em local a ser definido pelas partes, admitindo‑se prorrogação por escrito.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Multa por atraso na entrega (limitada)",
+      "texto": "Em caso de atraso injustificado na entrega do bem, o VENDEDOR pagará ao COMPRADOR multa diária de 0,5% (meio por cento) sobre o valor do bem, limitada a 10% (dez por cento) do valor total.",
+      "aviso": "⚠️ A multa diária não pode ultrapassar 10% do valor do bem, conforme art. 413, CC."
+    },
+    {
+      "titulo": "Multa compensatória por desistência (10%)",
+      "texto": "Em caso de desistência injustificada por qualquer das partes, a parte desistente pagará à outra multa compensatória de 10% (dez por cento) sobre o valor atribuído ao bem, valor este considerado razoável e não abusivo.",
+      "aviso": "⚠️ Multa fixada em 10% é considerada razoável pela jurisprudência e evita abusos."
+    },
+    {
+      "titulo": "Cláusula resolutiva expressa",
+      "texto": "O descumprimento de qualquer obrigação estabelecida neste contrato autoriza a parte inocente a considerar resolvido o pacto, independentemente de notificação judicial, salvo se a lei exigir notificação prévia em razão da condição de consumidor da parte contrária.",
+      "aviso": "⚠️ Em contratos de consumo, pode ser necessária notificação prévia. Esta cláusula resguarda os direitos do consumidor."
+    },
+    {
+      "titulo": "Responsabilidade por evicção",
+      "texto": "O VENDEDOR responderá pela evicção de direito, nos termos dos arts. 447 a 457 do Código Civil, assegurando ao COMPRADOR o exercício dos direitos legais, incluindo a devolução do preço e indenização por benfeitorias.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Proibição de venda de bens de terceiros",
+      "texto": "O VENDEDOR declara ser legítimo proprietário do bem, inexistindo quaisquer ônus, dívidas, penhoras ou restrições que possam afetar a presente venda, comprometendo‑se a apresentar as certidões comprobatórias quando solicitado.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Pagamento em moeda corrente",
+      "texto": "O pagamento será efetuado em moeda corrente nacional, sendo que a quitação somente se dará após a compensação do respectivo valor, não sendo admitidos pagamentos em espécie acima do limite legal sem declaração de origem.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Parcelamento (observar juros legais)",
+      "texto": "O pagamento parcelado será efetuado conforme cronograma anexo, incidindo juros de mora de 1% ao mês apenas em caso de atraso, não sendo cobrados juros capitalizados.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Sinal / Arras confirmatórias",
+      "texto": "O valor pago a título de sinal (arras) será considerado como parte do pagamento e, em caso de inadimplemento sem culpa da parte que recebeu, a parte inocente poderá exigir a devolução em dobro ou reter o valor, nos termos dos arts. 417 a 420 do Código Civil, admitida a redução judicial por equidade.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Direito de arrependimento (prazo legal)",
+      "texto": "Fica assegurado ao COMPRADOR o direito de arrependimento no prazo de 7 (sete) dias, a contar da assinatura, desde que exercido antes da tradição do bem e sem uso que deprecie o objeto.",
+      "aviso": "⚠️ Em compras presenciais, o direito de arrependimento não é obrigatório, mas pode ser concedido contratualmente."
+    },
+    {
+      "titulo": "Fornecimento de documentos",
+      "texto": "O VENDEDOR se obriga a fornecer todos os documentos necessários à transferência de propriedade, incluindo certidões negativas e comprovantes de quitação de tributos, arcando com os custos das certidões que lhe competem por lei.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Vistoria de saída (imóvel)",
+      "texto": "O VENDEDOR franqueará o acesso ao imóvel para vistoria final pelo COMPRADOR em até 48 horas antes da entrega das chaves, lavrando‑se termo de vistoria que integrará este contrato.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Desocupação do imóvel (prazo flexível)",
+      "texto": "O VENDEDOR se obriga a desocupar o imóvel completamente no prazo de 30 (trinta) dias após a assinatura, podendo este prazo ser estendido por acordo expresso entre as partes.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Quitação de débitos do imóvel",
+      "texto": "O VENDEDOR declara que o imóvel encontra‑se em dia com as obrigações condominiais, IPTU e demais taxas, apresentando as respectivas certidões negativas até a data da assinatura.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Rescisão por inadimplemento",
+      "texto": "A falta de pagamento de qualquer parcela no prazo estipulado autoriza o VENDEDOR a considerar rescindido o contrato, com perda do sinal dado em garantia, nos termos do art. 475 do Código Civil, sem prejuízo da possibilidade de redução judicial da multa (art. 413, CC).",
+      "aviso": "⚠️ O valor das arras pode ser reduzido judicialmente se considerado excessivo (art. 413, CC)."
+    },
+    {
+      "titulo": "Comissão de corretagem",
+      "texto": "As partes declaram que não houve intermediação de corretores, sendo a negociação direta. Caso exista comissão de corretagem pendente, esta será de responsabilidade exclusiva do VENDEDOR, salvo ajuste diverso.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Cessão de direitos",
+      "texto": "O presente contrato não poderá ser cedido ou transferido a terceiros, salvo com autorização expressa da outra parte, sendo nula qualquer cessão feita em desacordo com esta cláusula.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Irretratabilidade da proposta",
+      "texto": "A presente proposta de compra e venda é feita em caráter irrevogável e irretratável pelo prazo de 15 (quinze) dias, contados da data de sua apresentação, findo o qual perderá a validade se não aceita.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Retenção de benfeitorias (com ressalva)",
+      "texto": "O COMPRADOR não terá direito a indenização por benfeitorias realizadas antes da quitação total do preço, salvo se a rescisão ocorrer por culpa exclusiva do VENDEDOR, caso em que serão indenizadas as benfeitorias necessárias e úteis.",
+      "aviso": "⚠️ Se a rescisão for por culpa do vendedor, o comprador será indenizado pelas benfeitorias úteis e necessárias."
+    },
+    {
+      "titulo": "Seguro do bem após a entrega",
+      "texto": "A partir da entrega efetiva do bem, o COMPRADOR assume a responsabilidade pelo seguro, exonerando o VENDEDOR de qualquer responsabilidade por sinistros ocorridos após a tradição.",
+      "aviso": "⚠️ A responsabilidade do vendedor cessa com a entrega efetiva do bem."
+    },
+    {
+      "titulo": "Prazo para pagamento de impostos",
+      "texto": "O COMPRADOR se responsabiliza pelo recolhimento dos impostos incidentes sobre a transmissão do bem (ITBI, IPVA) no prazo legal, sob pena de multa e juros, devendo o VENDEDOR entregar os documentos necessários em tempo hábil.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Garantia de funcionamento de equipamentos",
+      "texto": "O VENDEDOR garante o funcionamento de todos os equipamentos e instalações existentes no imóvel pelo prazo de 90 (noventa) dias após a entrega, exceto desgaste natural, devendo os reparos ser comprovados por laudo técnico.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Aceitação de benfeitorias",
+      "texto": "O COMPRADOR aceita o imóvel com as benfeitorias existentes, não tendo direito a exigir reparos ou reformas adicionais, salvo vícios estruturais ou riscos à habitabilidade.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Domicílio das partes",
+      "texto": "As partes elegem os endereços constantes neste contrato como domicílio para fins de notificação, comprometendo‑se a comunicar qualquer alteração, sob pena de validade das comunicações enviadas ao endereço anterior.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Registro da venda de imóvel",
+      "texto": "A presente venda, quando envolver bem imóvel, deverá ser registrada no Cartório de Registro de Imóveis competente, nos termos do art. 1.245 do Código Civil, sob pena de ineficácia perante terceiros.",
+      "aviso": "⚠️ Sem registro no Cartório de Imóveis, a venda não vale contra terceiros (art. 1.245, CC)."
+    },
+    {
+      "titulo": "Cláusula de não concorrência (fundo de comércio)",
+      "texto": "Na hipótese de alienação de fundo de comércio, o VENDEDOR se obriga a não estabelecer negócio similar que concorra diretamente com o estabelecimento transferido, por prazo e raio a serem definidos pelas partes, observada a razoabilidade e vedado o abuso de direito.",
+      "aviso": "⚠️ Aplicável apenas na venda de fundo de comércio. O prazo e raio devem ser razoáveis para não caracterizar abuso."
     }
   ],
   "locacao": [
     {
       "titulo": "Prazo mínimo de vigência",
-      "texto": "O presente contrato terá vigência mínima de 30 meses...",
-      "aviso": "Contratos com prazo inferior a 30 meses perdem a estabilidade legal."
+      "texto": "O presente contrato terá vigência mínima de 30 (trinta) meses, nos termos do art. 46 da Lei nº 8.245/91 (Lei do Inquilinato), podendo ser renovado por iguais períodos.",
+      "aviso": "⚠️ Contratos com prazo inferior a 30 meses perdem a estabilidade legal."
+    },
+    {
+      "titulo": "Reajuste anual pelo índice pactuado",
+      "texto": "O valor do aluguel será reajustado anualmente pelo índice pactuado (IGP‑M, IPCA, etc.), conforme art. 17 da Lei nº 8.245/91.",
+      "aviso": "⚠️ O índice deve ser objetivo e comumente aceito (IPCA, IGP‑M)."
+    },
+    {
+      "titulo": "Multa por rescisão antecipada (proporcional)",
+      "texto": "Em caso de rescisão antecipada pelo LOCATÁRIO, será devida multa proporcional ao período restante, nos termos do art. 4º da Lei nº 8.245/91.",
+      "aviso": "⚠️ A multa deve ser proporcional ao período restante do contrato."
+    },
+    {
+      "titulo": "Benfeitorias necessárias e úteis",
+      "texto": "O LOCATÁRIO poderá realizar benfeitorias necessárias, independentemente de autorização, e benfeitorias úteis, desde que autorizadas pelo LOCADOR, nos termos do art. 35 da Lei nº 8.245/91.",
+      "aviso": "⚠️ As benfeitorias úteis dependem de autorização expressa do locador."
+    },
+    {
+      "titulo": "Vistoria detalhada",
+      "texto": "As partes realizarão vistoria detalhada do imóvel antes da entrega das chaves, lavrando termo assinado por ambas, que integrará este contrato para todos os fins.",
+      "aviso": "⚠️ A vistoria serve como prova das condições do imóvel na entrega."
+    },
+    {
+      "titulo": "Pagamento do aluguel e encargos",
+      "texto": "O aluguel e os encargos (condomínio, IPTU, água, luz, gás) serão pagos pontualmente, podendo o LOCADOR, em caso de atraso, exigir multa de 10% e juros de 1% ao mês.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Sublocação vedada",
+      "texto": "É vedada a sublocação total ou parcial do imóvel sem autorização expressa do LOCADOR, sob pena de rescisão contratual.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Conservação do imóvel",
+      "texto": "O LOCATÁRIO obriga‑se a conservar o imóvel como se seu fosse, realizando pequenos reparos e manutenções necessárias ao uso normal.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Direito de preferência na aquisição",
+      "texto": "Em caso de venda do imóvel, o LOCATÁRIO terá direito de preferência na aquisição, nos termos do art. 27 da Lei nº 8.245/91.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Vistoria de saída",
+      "texto": "Ao término da locação, será realizada nova vistoria para constatar as condições do imóvel, devendo o LOCATÁRIO restituí‑lo nas mesmas condições recebidas, salvo desgaste natural.",
+      "aviso": ""
+    }
+  ],
+  "prestacao_servico": [
+    {
+      "titulo": "Obrigações do contratado",
+      "texto": "O CONTRATADO se obriga a executar os serviços descritos neste contrato com zelo, diligência e qualidade técnica, fornecendo todos os materiais e equipamentos necessários, salvo disposição em contrário.",
+      "aviso": "⚠️ As obrigações devem ser claras e objetivas para evitar litígios futuros."
+    },
+    {
+      "titulo": "Obrigações do contratante",
+      "texto": "O CONTRATANTE se obriga a efetuar os pagamentos nas datas estipuladas, fornecer as informações e acesso necessários para a execução dos serviços, e não utilizar os serviços para fins ilícitos.",
+      "aviso": "⚠️ O contratante deve fornecer condições adequadas para a execução do serviço."
+    },
+    {
+      "titulo": "Rescisão por inadimplemento",
+      "texto": "O descumprimento de qualquer obrigação contratual autoriza a parte inocente a rescindir o contrato de pleno direito, mediante notificação prévia de 10 dias para purgação da mora, sem prejuízo de indenização por perdas e danos.",
+      "aviso": "⚠️ A rescisão sem justa causa pode gerar indenização por perdas e danos."
+    },
+    {
+      "titulo": "Multa e juros de mora",
+      "texto": "Em caso de atraso no pagamento pelo CONTRATANTE, incidirão multa de 2% e juros de mora de 1% ao mês sobre o valor devido, sem prejuízo da rescisão contratual.",
+      "aviso": "⚠️ Multas superiores a 2% podem ser consideradas abusivas (art. 413, CC)."
+    },
+    {
+      "titulo": "Sigilo e confidencialidade",
+      "texto": "O CONTRATADO se obriga a manter absoluto sigilo sobre todas as informações, dados, documentos e materiais a que tiver acesso em razão da prestação dos serviços, sob pena de responsabilização civil e criminal.",
+      "aviso": "⚠️ A violação de sigilo pode gerar responsabilidade criminal, além de civil."
+    },
+    {
+      "titulo": "Propriedade intelectual",
+      "texto": "Todos os direitos de propriedade intelectual sobre os trabalhos produzidos pelo CONTRATADO no âmbito deste contrato pertencerão ao CONTRATANTE, salvo disposição expressa em contrário.",
+      "aviso": "⚠️ Sem previsão contratual, a propriedade intelectual pode permanecer com o contratado."
+    },
+    {
+      "titulo": "Prazo de vigência e prorrogação",
+      "texto": "O presente contrato vigorará pelo prazo estipulado, podendo ser prorrogado por acordo expresso entre as partes, mediante termo aditivo.",
+      "aviso": "⚠️ Prorrogações devem ser formalizadas por escrito para evitar alegações de contrato verbal."
+    },
+    {
+      "titulo": "Foro de eleição",
+      "texto": "Fica eleito o Foro da Comarca de [cidade] para dirimir quaisquer dúvidas ou litígios oriundos deste contrato, com renúncia de qualquer outro, por mais privilegiado que seja.",
+      "aviso": "⚠️ O foro deve ser o do domicílio do contratado ou contratante, conforme pactuado."
+    },
+    {
+      "titulo": "Responsabilidade civil",
+      "texto": "O CONTRATADO responderá civilmente por todos os danos materiais e morais que causar ao CONTRATANTE ou a terceiros em decorrência da execução dos serviços, nos termos dos arts. 186 e 927 do Código Civil.",
+      "aviso": "⚠️ A responsabilidade civil independe de culpa em atividades de risco (art. 927, parágrafo único, CC)."
+    },
+    {
+      "titulo": "Subcontratação",
+      "texto": "O CONTRATADO poderá subcontratar terceiros para auxiliar na execução dos serviços, desde que haja autorização expressa do CONTRATANTE, permanecendo o CONTRATADO como único responsável perante o CONTRATANTE.",
+      "aviso": "⚠️ A subcontratação sem autorização expressa pode ser considerada descumprimento contratual."
+    }
+  ],
+  "permuta": [
+    {
+      "titulo": "Torna (compensação)",
+      "texto": "Em razão da diferença de valor entre os bens permutados, o PERMUTANTE 2 pagará ao PERMUTANTE 1 a título de torna a importância acordada, nas condições estabelecidas neste contrato.",
+      "aviso": "⚠️ A torna deve ser paga conforme acordado; o atraso pode gerar juros e multa."
+    },
+    {
+      "titulo": "Garantia contra evicção",
+      "texto": "Ambos os permutantes respondem pela evicção de direito, nos termos dos arts. 447 a 457 do Código Civil, assegurando à parte contrária o exercício dos direitos legais, incluindo a devolução do bem e indenização por benfeitorias.",
+      "aviso": "⚠️ A evicção pode gerar indenização por perdas e danos (art. 447, CC)."
+    },
+    {
+      "titulo": "Despesas de transferência",
+      "texto": "Todas as despesas decorrentes da transferência de propriedade dos bens permutados, incluindo tributos (ITBI, IPVA, taxas cartorárias) e emolumentos, serão arcadas igualmente por ambas as partes, salvo disposição em contrário.",
+      "aviso": "⚠️ As despesas podem ser negociadas entre as partes; o inadimplemento pode gerar ônus."
+    },
+    {
+      "titulo": "Vistoria prévia",
+      "texto": "Ambas as partes declaram ter vistoriado os bens permutados e os aceitam no estado em que se encontram, sem prejuízo da garantia legal contra vícios ocultos.",
+      "aviso": "⚠️ A vistoria não afasta a garantia contra vícios ocultos."
+    },
+    {
+      "titulo": "Prazo para entrega dos bens",
+      "texto": "Os bens permutados serão entregues no prazo de até 30 (trinta) dias corridos a contar da assinatura deste contrato, em local a ser definido pelas partes, admitindo-se prorrogação por escrito.",
+      "aviso": "⚠️ O prazo deve ser razoável e pode ser prorrogado por acordo expresso."
+    },
+    {
+      "titulo": "Multa por atraso na entrega",
+      "texto": "Em caso de atraso injustificado na entrega de qualquer dos bens, a parte inadimplente pagará à outra multa diária de 0,5% (meio por cento) sobre o valor atribuído ao bem, limitada a 10% (dez por cento) do valor total.",
+      "aviso": "⚠️ Multas superiores a 10% podem ser consideradas abusivas (art. 413, CC)."
+    },
+    {
+      "titulo": "Cláusula resolutiva expressa",
+      "texto": "O descumprimento de qualquer obrigação estabelecida neste contrato autoriza a parte inocente a considerar resolvido o pacto, independentemente de notificação judicial.",
+      "aviso": "⚠️ Em contratos de consumo, pode ser necessária notificação prévia."
+    },
+    {
+      "titulo": "Foro de eleição",
+      "texto": "Fica eleito o Foro da Comarca de [cidade] para dirimir quaisquer dúvidas ou litígios oriundos deste contrato, com renúncia de qualquer outro, por mais privilegiado que seja.",
+      "aviso": "⚠️ O foro deve ser o do domicílio de uma das partes, conforme pactuado."
+    },
+    {
+      "titulo": "Declaração de propriedade",
+      "texto": "Ambos os permutantes declaram ser legítimos proprietários dos bens objeto desta permuta, inexistindo quaisquer ônus, dívidas, penhoras ou restrições que possam afetar a presente transação.",
+      "aviso": "⚠️ A falsidade desta declaração pode gerar responsabilidade civil e criminal."
+    },
+    {
+      "titulo": "Aceitação expressa",
+      "texto": "Ambas as partes declaram aceitar expressamente os termos desta permuta, em todos os seus aspectos, obrigando-se por si e seus sucessores ao fiel cumprimento do pactuado.",
+      "aviso": "⚠️ A aceitação é essencial para a validade do contrato; sem ela, o pacto é nulo."
+    }
+  ],
+  "doacao": [
+    {
+      "titulo": "Encargo ou condição",
+      "texto": "A presente doação fica condicionada ao cumprimento do seguinte encargo pelo DONATÁRIO: [descrever o encargo], sob pena de reversão do bem ao DOADOR, nos termos do art. 555 do Código Civil.",
+      "aviso": "⚠️ O encargo deve ser lícito, possível e determinado, sob pena de nulidade (art. 136, CC)."
+    },
+    {
+      "titulo": "Cláusula de irrevogabilidade",
+      "texto": "A presente doação é feita em caráter irrevogável e irretratável, ressalvadas as hipóteses de revogação por ingratidão ou descumprimento de encargo, nos termos dos arts. 555 e 557 do CC.",
+      "aviso": "⚠️ A irrevogabilidade não impede a revogação por ingratidão ou descumprimento do encargo."
+    },
+    {
+      "titulo": "Doação com reserva de usufruto",
+      "texto": "O DOADOR reserva para si o direito de usufruto vitalício sobre o bem doado, podendo usá‑lo e fruí‑lo sem qualquer impedimento, nos termos do art. 1.390 do Código Civil.",
+      "aviso": "⚠️ O usufruto deve ser registrado no Cartório de Registro de Imóveis para valer contra terceiros."
+    },
+    {
+      "titulo": "Garantia contra vícios",
+      "texto": "O DOADOR não responde por vícios redibitórios ou evicção, salvo se houver má‑fé ou dolo, nos termos do art. 552 do Código Civil.",
+      "aviso": "⚠️ O doador só responde por vícios se agir com má‑fé; em doações puras, não há garantia."
+    },
+    {
+      "titulo": "Aceitação expressa",
+      "texto": "O DONATÁRIO declara aceitar expressamente a presente doação, em todos os seus termos, tornando‑se proprietário do bem a partir desta data, sujeitando‑se ao encargo ora estipulado.",
+      "aviso": "⚠️ A aceitação é essencial para a validade da doação; sem ela, o contrato é nulo."
+    },
+    {
+      "titulo": "Tradição do bem",
+      "texto": "A tradição do bem doado será feita de forma simbólica, mediante a assinatura deste instrumento, considerando‑se o DONATÁRIO imitido na posse a partir desta data, salvo se o bem exigir registro (imóvel).",
+      "aviso": ""
+    },
+    {
+      "titulo": "Isenção de responsabilidade por dívidas",
+      "texto": "O DOADOR declara que o bem doado encontra‑se livre de quaisquer ônus, dívidas ou gravames, responsabilizando‑se integralmente pela veracidade desta declaração.",
+      "aviso": "⚠️ Esta cláusula protege o donatário, mas não exclui a responsabilidade do doador perante credores."
+    },
+    {
+      "titulo": "Foro de eleição",
+      "texto": "Fica eleito o Foro da Comarca de [cidade] para dirimir quaisquer dúvidas ou litígios oriundos da presente doação, com renúncia de qualquer outro, por mais privilegiado que seja.",
+      "aviso": "⚠️ O foro deve ser o do domicílio do doador ou donatário, conforme pactuado."
+    },
+    {
+      "titulo": "Proibição de alienação temporária",
+      "texto": "O DONATÁRIO não poderá alienar, gravar ou onerar o bem doado pelo prazo de 5 (cinco) anos, contados da assinatura deste instrumento, salvo autorização expressa do DOADOR.",
+      "aviso": "⚠️ A cláusula de inalienabilidade temporária deve respeitar o prazo legal e a função social do bem."
+    },
+    {
+      "titulo": "Direito de acrescer",
+      "texto": "Na hipótese de falecimento do DONATÁRIO antes da tradição do bem, a doação reverterá em favor de seus herdeiros, salvo disposição em contrário expressa neste instrumento.",
+      "aviso": "⚠️ O direito de acrescer pode ser afastado por cláusula expressa em contrário."
+    }
+  ],
+  "contrato_social": [
+    {
+      "titulo": "Administração da sociedade",
+      "texto": "A administração da sociedade será exercida pelo(s) sócio(s) designado(s) no contrato social, que poderá(ão) praticar todos os atos de gestão ordinária, nos termos do art. 1.060 do Código Civil.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Mandato do administrador",
+      "texto": "O administrador exercerá o cargo por prazo indeterminado, salvo designação de sócio com mandato por tempo certo, podendo ser destituído a qualquer tempo por deliberação dos sócios que representem mais da metade do capital social, nos termos do art. 1.063, § 1º, do CC.",
+      "aviso": "⚠️ A destituição sem justa causa pode gerar direito a indenização, se previsto."
+    },
+    {
+      "titulo": "Remuneração do administrador",
+      "texto": "A remuneração do administrador, quando houver, será fixada em assembleia de sócios, podendo consistir em pró‑labore mensal ou participação nos lucros, respeitado o disposto no art. 1.071, I, do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Distribuição de lucros desproporcional",
+      "texto": "Os sócios poderão estabelecer distribuição de lucros em proporção diversa da participação no capital social, desde que tal disposição conste expressamente no contrato social, nos termos do art. 1.007 do CC.",
+      "aviso": "⚠️ A distribuição desproporcional deve ser expressamente prevista no contrato, sob pena de não ser oponível ao Fisco."
+    },
+    {
+      "titulo": "Cessão de quotas",
+      "texto": "As quotas são indivisíveis em relação à sociedade, mas podem ser cedidas total ou parcialmente a terceiros, desde que não haja oposição de sócios que representem mais de ¼ (um quarto) do capital social, nos termos do art. 1.057 do CC.",
+      "aviso": "⚠️ Verifique se há cláusula de preferência e notificação prévia; sem elas, a cessão pode ser impugnada."
+    },
+    {
+      "titulo": "Direito de preferência na cessão",
+      "texto": "Na cessão de quotas, os demais sócios terão direito de preferência, na proporção de suas participações, devendo ser notificados com antecedência mínima de 30 (trinta) dias, sob pena de ineficácia da cessão perante a sociedade.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Falecimento de sócio",
+      "texto": "Em caso de falecimento de sócio, a sociedade continuará com os sócios remanescentes e os herdeiros do sócio falecido, salvo se estes optarem pela retirada ou se o contrato social estabelecer a dissolução parcial da sociedade.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Exclusão de sócio minoritário",
+      "texto": "Poderá ser excluído o sócio minoritário que estiver pondo em risco a continuidade da empresa, em virtude de atos de inegável gravidade, mediante deliberação dos sócios que representem mais da metade do capital social, nos termos do art. 1.030 do CC.",
+      "aviso": "⚠️ A exclusão depende de justa causa e deliberação da maioria do capital, com ampla defesa."
+    },
+    {
+      "titulo": "Recesso e retirada de sócio",
+      "texto": "O sócio que dissentir de alteração contratual majoritariamente aprovada terá direito de retirar‑se da sociedade, mediante notificação aos demais sócios, nos termos do art. 1.031 do CC.",
+      "aviso": "⚠️ O direito de retirada é garantido em alterações contratuais que aumentem a responsabilidade ou modifiquem o objeto social."
+    },
+    {
+      "titulo": "Responsabilidade dos sócios",
+      "texto": "A responsabilidade de cada sócio é limitada ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital social, nos termos do art. 1.052 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Aumento de capital social",
+      "texto": "O capital social poderá ser aumentado por deliberação dos sócios, com a correspondente alteração contratual, respeitando‑se o direito de preferência dos sócios existentes para subscrever as novas quotas, nos termos do art. 1.081 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Redução do capital social",
+      "texto": "A redução do capital social, quando houver perdas irreparáveis ou quando considerado excessivo para o objeto da sociedade, dependerá de deliberação dos sócios, nos termos do art. 1.082 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Assembleia de sócios",
+      "texto": "As deliberações dos sócios serão tomadas em assembleia, convocada com pelo menos 8 (oito) dias de antecedência, podendo ser realizadas também por consulta escrita ou meio eletrônico, nos termos do art. 1.072 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Deliberações por maioria simples",
+      "texto": "As deliberações sobre matérias de gestão ordinária serão tomadas por maioria simples dos presentes na assembleia, computando‑se os votos segundo a participação no capital social, nos termos do art. 1.074 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Proibição de concorrência do sócio",
+      "texto": "O sócio não poderá, sem consentimento dos demais, exercer atividade concorrente com a sociedade, sob pena de ser responsabilizado pelos prejuízos causados, nos termos do art. 1.015 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Domicílio fiscal e sede",
+      "texto": "A sociedade tem sua sede e foro na cidade indicada, podendo abrir filiais ou outros estabelecimentos mediante deliberação dos sócios, nos termos do art. 1.053 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Início das atividades",
+      "texto": "A sociedade iniciará suas atividades a partir da data de registro do presente contrato na Junta Comercial, considerando‑se constituída para todos os efeitos legais.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Prazo de duração",
+      "texto": "A sociedade terá duração por tempo indeterminado, salvo se os sócios pactuarem prazo determinado, hipótese em que a dissolução ocorrerá no termo final, prorrogável por deliberação unânime.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Balanço patrimonial",
+      "texto": "Ao término de cada exercício social, em 31 de dezembro, será levantado o balanço patrimonial e demonstração de resultados, que serão apresentados aos sócios nos 4 (quatro) meses seguintes, nos termos do art. 1.065 do CC.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Distribuição de prejuízos",
+      "texto": "Os prejuízos apurados serão suportados pelos sócios na proporção de suas participações no capital social, salvo disposição contratual em contrário.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Nomeação de procuradores",
+      "texto": "A sociedade poderá nomear procuradores por tempo determinado, com poderes específicos, mediante assinatura do administrador autorizado.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Dissolução da sociedade",
+      "texto": "A sociedade será dissolvida nas hipóteses previstas no art. 1.033 do Código Civil, incluindo o vencimento do prazo, deliberação dos sócios, falta de pluralidade de sócios reconstituída no prazo de 180 dias, ou extinção de autorização para funcionar.",
+      "aviso": "⚠️ A dissolução deve seguir procedimento legal, com nomeação de liquidante."
+    },
+    {
+      "titulo": "Liquidação",
+      "texto": "Em caso de dissolução, a sociedade entrará em liquidação, nomeando‑se liquidante nos termos do art. 1.036 do CC, o qual procederá à realização do ativo e pagamento do passivo.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Foro de eleição",
+      "texto": "Fica eleito o Foro da Comarca da sede da sociedade para dirimir quaisquer dúvidas ou litígios oriundos do presente contrato, com renúncia a qualquer outro, por mais privilegiado que seja.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Registro do contrato",
+      "texto": "O presente contrato será arquivado na Junta Comercial competente, nos termos da Lei nº 8.934/94, produzindo efeitos perante terceiros a partir da data do registro.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Alteração contratual",
+      "texto": "Qualquer alteração deste contrato social dependerá de deliberação dos sócios, conforme quórum previsto em lei, e será formalizada por meio de alteração contratual averbada na Junta Comercial.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Vedação ao uso indevido do nome empresarial",
+      "texto": "Os sócios não poderão utilizar o nome empresarial para fins estranhos ao objeto social, respondendo civil e criminalmente pelos abusos cometidos.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Pacto de não concorrência entre sócios",
+      "texto": "Os sócios poderão pactuar cláusula de não concorrência, estabelecendo que, durante a vigência da sociedade e por até 2 (dois) anos após a retirada, não exercerão atividade concorrente, desde que haja compensação financeira prevista em acordo específico.",
+      "aviso": "⚠️ A não concorrência exige compensação financeira e prazo razoável, sob pena de abuso."
+    },
+    {
+      "titulo": "Integralização do capital social",
+      "texto": "O capital social será integralizado, no ato, em moeda corrente nacional, ou conforme cronograma de integralização anexo, respondendo os sócios pela exata integralização de suas quotas, nos termos do art. 1.055 do CC.",
+      "aviso": "⚠️ A integralização em bens requer avaliação e aceitação pelos sócios; em dinheiro, deve ser comprovada."
+    },
+    {
+      "titulo": "Disposições gerais",
+      "texto": "As omissões deste contrato serão regidas pelas disposições da Lei nº 10.406/2002 (Código Civil) aplicáveis às sociedades limitadas, em especial os arts. 1.052 a 1.087.",
+      "aviso": ""
+    }
+  ],
+  "aluguel_generico": [
+    {
+      "titulo": "Uso exclusivo do pasto",
+      "texto": "O LOCATÁRIO utilizará o pasto exclusivamente para a criação de animais, sendo vedada qualquer outra finalidade sem autorização expressa do LOCADOR.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Lotação máxima do pasto",
+      "texto": "A quantidade de animais mantida no pasto não poderá exceder a capacidade de suporte da área, estimada em [X] animais por hectare, evitando a degradação do solo e da pastagem.",
+      "aviso": "⚠️ A capacidade de suporte deve ser calculada tecnicamente; excesso de animais pode gerar degradação e responsabilização."
+    },
+    {
+      "titulo": "Conservação da pastagem",
+      "texto": "O LOCATÁRIO obriga-se a manter o pasto em boas condições, realizando a roçada periódica, controle de plantas invasoras e adubação quando necessário, devolvendo a área em estado similar ao recebido.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Manutenção de cercas e aguadas",
+      "texto": "É de responsabilidade do LOCATÁRIO a manutenção das cercas, porteiras, bebedouros e demais instalações existentes no local, devendo comunicar imediatamente ao LOCADOR qualquer necessidade de reparo estrutural.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Proibição de benfeitorias sem autorização",
+      "texto": "O LOCATÁRIO não poderá realizar benfeitorias, construções ou alterações na área sem prévia autorização por escrito do LOCADOR. Eventuais benfeitorias autorizadas não darão direito a indenização ou retenção do imóvel.",
+      "aviso": "⚠️ Benfeitorias não autorizadas não geram direito a indenização ou retenção (art. 1.219, CC)."
+    },
+    {
+      "titulo": "Responsabilidade por danos ambientais",
+      "texto": "O LOCATÁRIO responderá integralmente por danos ambientais causados durante a vigência do contrato, incluindo erosão, contaminação do solo ou da água, e destruição de vegetação nativa, nos termos da Lei nº 9.605/98.",
+      "aviso": "⚠️ Crimes ambientais são punidos com pena de detenção e multa, inclusive para pessoas jurídicas."
+    },
+    {
+      "titulo": "Subaluguel ou empréstimo vedado",
+      "texto": "É vedado ao LOCATÁRIO subalugar, emprestar ou transferir o uso do bem a terceiros, total ou parcialmente, sem autorização expressa do LOCADOR, sob pena de rescisão contratual.",
+      "aviso": "⚠️ A sublocação sem autorização pode levar à rescisão do contrato e perda do aluguel."
+    },
+    {
+      "titulo": "Vistoria inicial e final",
+      "texto": "As partes declaram ter realizado vistoria do bem no início do contrato, a qual será documentada por meio de laudo ou fotos. Ao final, nova vistoria será efetuada para verificar o estado de devolução.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Seguro do bem",
+      "texto": "Durante a vigência do contrato, o LOCATÁRIO poderá contratar seguro contra incêndio, roubo ou danos para o bem alugado. Caso não contrate, assumirá integralmente os riscos por perda ou deterioração do bem.",
+      "aviso": "⚠️ A ausência de seguro transfere ao LOCATÁRIO os riscos de perda, inclusive por caso fortuito."
+    },
+    {
+      "titulo": "Responsabilidade por acidentes",
+      "texto": "O LOCATÁRIO assume total responsabilidade por acidentes que envolvam o bem alugado, inclusive danos causados a terceiros, isentando o LOCADOR de qualquer indenização, salvo culpa exclusiva deste último.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Fornecimento de água e energia",
+      "texto": "O LOCADOR assegura o fornecimento regular de água durante o período do contrato, salvo em casos de força maior. O LOCATÁRIO arcará com as despesas de energia elétrica, se houver.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Uso de agrotóxicos",
+      "texto": "O LOCATÁRIO somente poderá aplicar defensivos agrícolas ou fertilizantes após aprovação do LOCADOR, respeitando as recomendações técnicas e a legislação ambiental, sob pena de responsabilização por danos.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Manutenção de máquinas e equipamentos",
+      "texto": "O LOCATÁRIO compromete-se a realizar a manutenção preventiva e corretiva das máquinas/equipamentos alugados, conforme instruções do fabricante, correndo as despesas por sua conta.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Devolução do bem em condições normais de uso",
+      "texto": "Ao término do contrato, o bem será devolvido no mesmo estado de conservação e funcionamento em que foi recebido, ressalvado o desgaste natural decorrente do uso regular.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Multa por atraso na devolução",
+      "texto": "Se o LOCATÁRIO não devolver o bem na data pactuada, pagará multa diária de 0,5% do valor do aluguel mensal, limitada a 10% do valor total do contrato (art. 413, CC).",
+      "aviso": "⚠️ A multa diária está limitada a 10% do valor total; valores superiores podem ser considerados abusivos."
+    },
+    {
+      "titulo": "Direito de retenção vedado",
+      "texto": "O LOCATÁRIO não poderá reter o bem alugado sob alegação de benfeitorias ou créditos contra o LOCADOR, salvo determinação judicial.",
+      "aviso": "⚠️ A proibição de retenção é válida, mas em casos excepcionais o juiz pode autorizá-la."
+    },
+    {
+      "titulo": "Proibição de alteração estrutural do bem",
+      "texto": "É proibida qualquer modificação na estrutura do bem (máquina, veículo ou instalação) sem consentimento do LOCADOR. As alterações autorizadas serão incorporadas ao bem sem indenização.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Comunicação imediata de defeitos",
+      "texto": "O LOCATÁRIO deve comunicar ao LOCADOR, em até 48 horas, qualquer defeito ou problema observado no bem, sob pena de responder pelos danos agravados pela omissão.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Avaliação técnica inicial",
+      "texto": "Antes da entrega, o bem será submetido a uma avaliação técnica, que integrará o contrato como anexo, descrevendo seu estado e eventuais avarias.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Limitação de horas de uso (máquinas)",
+      "texto": "O LOCATÁRIO não poderá exceder a jornada diária de [X] horas de uso da máquina/equipamento, sob pena de pagamento adicional conforme tabela anexa.",
+      "aviso": "⚠️ A jornada deve ser razoável e o excesso pode ser cobrado como adicional."
+    },
+    {
+      "titulo": "Garantia de funcionamento pelo locador",
+      "texto": "O LOCADOR garante o funcionamento do bem no ato da entrega, respondendo pelos vícios ocultos que impeçam sua utilização, nos termos do art. 441 do Código Civil.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Despesas de transporte",
+      "texto": "As despesas de transporte do bem até o local de uso e sua devolução serão arcadas pelo LOCATÁRIO, salvo ajuste diverso.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Pagamento pontual e juros de mora",
+      "texto": "O pagamento do aluguel será efetuado na data ajustada, sob pena de multa de 2% e juros de mora de 1% ao mês, sem prejuízo da rescisão contratual.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Direito de preferência na renovação",
+      "texto": "Findo o prazo contratual, o LOCATÁRIO terá preferência para renovação, em igualdade de condições com terceiros, devendo manifestar interesse por escrito com 30 dias de antecedência.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Rescisão por descumprimento",
+      "texto": "O descumprimento de qualquer obrigação contratual autoriza a parte inocente a rescindir o contrato de pleno direito, mediante notificação prévia de 10 dias para purgação da mora.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Adaptações à legislação ambiental",
+      "texto": "O LOCATÁRIO declara conhecer e cumprirá a legislação ambiental vigente, em especial quanto à reserva legal e áreas de preservação permanente existentes na propriedade.",
+      "aviso": "⚠️ O descumprimento da legislação ambiental pode gerar multas e interdição da atividade."
+    },
+    {
+      "titulo": "Força maior e caso fortuito",
+      "texto": "Nenhuma das partes será responsável por descumprimento decorrente de força maior ou caso fortuito, nos termos do art. 393 do Código Civil, comunicando-se a outra parte em até 5 dias.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Fornecimento de documentos e licenças",
+      "texto": "O LOCADOR se responsabiliza por manter vigentes todas as licenças e autorizações necessárias ao uso do bem, entregando cópia ao LOCATÁRIO quando solicitado.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Renovação automática se não houver oposição",
+      "texto": "O contrato será prorrogado automaticamente por igual período se nenhuma das partes se manifestar em contrário com até 30 dias de antecedência do termo final.",
+      "aviso": "⚠️ A renovação automática pode ser afastada por manifestação expressa de qualquer parte."
+    },
+    {
+      "titulo": "Divulgação de cláusulas essenciais",
+      "texto": "As cláusulas que definem o valor do aluguel, o prazo e a descrição do bem são consideradas essenciais, não podendo ser alteradas sem mútuo consentimento.",
+      "aviso": ""
+    }
+  ],
+  "arrendamento_rural": [
+    {
+      "titulo": "Destinação exclusiva do imóvel",
+      "texto": "O imóvel será destinado exclusivamente à atividade de [agricultura/pecuária], sendo vedada qualquer outra utilização sem autorização expressa do ARRENDADOR.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Prazo mínimo legal",
+      "texto": "O prazo do arrendamento respeita os limites mínimos fixados pelo art. 13 do Decreto nº 59.566/66: 3 (três) anos para agricultura e 5 (cinco) anos para pecuária, salvo casos excepcionais previstos em lei.",
+      "aviso": "⚠️ Prazos inferiores aos mínimos legais são nulos de pleno direito (art. 13, Dec. 59.566/66)."
+    },
+    {
+      "titulo": "Conservação do solo e meio ambiente",
+      "texto": "O ARRENDATÁRIO obriga‑se a conservar o solo, realizar práticas de manejo sustentável, evitar erosão e cumprir a legislação ambiental, respondendo por danos causados, nos termos da Lei nº 9.605/98.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Manutenção de cercas e benfeitorias",
+      "texto": "É de responsabilidade do ARRENDATÁRIO a manutenção das cercas, porteiras, aguadas e demais instalações existentes, devendo comunicar imediatamente ao ARRENDADOR qualquer necessidade de reparo estrutural.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Proibição de benfeitorias sem autorização",
+      "texto": "O ARRENDATÁRIO não poderá realizar benfeitorias ou construções sem autorização expressa do ARRENDADOR. As benfeitorias autorizadas serão incorporadas ao imóvel sem direito a indenização ou retenção.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Direito de preferência na renovação",
+      "texto": "Ao final do contrato, o ARRENDATÁRIO terá direito de preferência na renovação, em igualdade de condições com terceiros, devendo manifestar interesse por escrito com até 6 (seis) meses de antecedência, conforme art. 22 do Decreto nº 59.566/66.",
+      "aviso": "⚠️ O arrendatário deve manifestar interesse com até 6 meses de antecedência."
+    },
+    {
+      "titulo": "Pagamento do arrendamento em dinheiro ou frutos",
+      "texto": "O arrendamento será pago conforme estipulado, podendo ser em dinheiro, produtos agrícolas ou percentual da produção, desde que expressamente pactuado.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Reajuste anual pelo índice pactuado",
+      "texto": "O valor do arrendamento será reajustado anualmente com base no índice acordado (IPCA, IGP‑M, etc.), aplicando‑se sobre o valor da parcela anual, conforme cláusula própria.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Multa por atraso no pagamento",
+      "texto": "Em caso de atraso no pagamento, incidirá multa de 2% e juros de mora de 1% ao mês, sem prejuízo da rescisão contratual.",
+      "aviso": "⚠️ A multa de 2% e juros de 1% são padrão; valores superiores podem ser considerados abusivos."
+    },
+    {
+      "titulo": "Seguro rural",
+      "texto": "O ARRENDATÁRIO poderá contratar seguro rural para cobertura de sinistros climáticos, ficando o ARRENDADOR isento de responsabilidade por perdas de safra.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Subarrendamento ou cessão",
+      "texto": "É vedado o subarrendamento, cessão ou transferência total ou parcial do contrato sem autorização expressa do ARRENDADOR, sob pena de rescisão.",
+      "aviso": "⚠️ A proibição deve ser expressa; a autorização tácita pode ser interpretada como consentimento."
+    },
+    {
+      "titulo": "Vistoria inicial e final",
+      "texto": "As partes realizarão vistoria do imóvel no início e ao final do contrato, documentando o estado da propriedade para verificação de eventuais danos ou benfeitorias.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Força maior e caso fortuito",
+      "texto": "Nenhuma das partes será responsável pelo descumprimento de obrigações decorrentes de força maior ou caso fortuito, nos termos do art. 393 do Código Civil, devendo a parte afetada comunicar a outra em até 15 dias.",
+      "aviso": "⚠️ A comunicação deve ser feita em 15 dias, sob pena de perda do direito de invocar o evento."
+    },
+    {
+      "titulo": "Rescisão por descumprimento",
+      "texto": "O descumprimento de qualquer cláusula autoriza a parte inocente a rescindir o contrato de pleno direito, mediante notificação prévia de 30 dias para purgação da mora.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Aviso prévio para desocupação",
+      "texto": "Ao término do contrato, o ARRENDATÁRIO se obriga a desocupar o imóvel no prazo máximo de 90 (noventa) dias, entregando‑o livre de pessoas e bens.",
+      "aviso": "⚠️ O prazo de 90 dias é usual, mas pode ser ajustado caso a caso."
+    },
+    {
+      "titulo": "Culturas permanentes e benfeitorias",
+      "texto": "Culturas permanentes e benfeitorias realizadas com autorização serão indenizadas ao ARRENDATÁRIO, salvo disposição contratual em contrário, nos termos do art. 15 do Decreto nº 59.566/66.",
+      "aviso": "⚠️ Sem previsão contratual, o arrendatário pode ter direito a indenização, salvo disposição em contrário."
+    },
+    {
+      "titulo": "Proibição de retirada de vegetação nativa",
+      "texto": "O ARRENDATÁRIO não poderá suprimir vegetação nativa, áreas de preservação permanente ou reserva legal sem autorização do órgão ambiental competente.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Responsabilidade por tributos",
+      "texto": "O ITR (Imposto Territorial Rural) e demais tributos incidentes sobre o imóvel são de responsabilidade do ARRENDADOR, salvo disposição expressa em contrário.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Fornecimento de água e energia",
+      "texto": "O ARRENDADOR assegura o fornecimento regular de água ao imóvel durante o período contratual, cabendo ao ARRENDATÁRIO as despesas de energia elétrica, se houver.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Controle de pragas e doenças",
+      "texto": "O ARRENDATÁRIO se obriga a adotar medidas de controle de pragas e doenças, seguindo as recomendações técnicas e a legislação sanitária, comunicando qualquer infestação significativa ao ARRENDADOR.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Acesso e circulação",
+      "texto": "O ARRENDATÁRIO terá livre acesso ao imóvel e suas dependências para a exploração da atividade, respeitando‑se as áreas de servidão e passagem.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Obrigação de informar alterações cadastrais",
+      "texto": "Qualquer alteração na situação cadastral do imóvel (área, matrícula) deverá ser comunicada imediatamente ao ARRENDATÁRIO.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Limitação de área arrendada",
+      "texto": "O arrendamento não poderá abranger área superior a 30% da propriedade, exceto se o proprietário residir no local, conforme legislação agrária.",
+      "aviso": "⚠️ A limitação visa evitar concentração fundiária e preservar a função social da propriedade."
+    },
+    {
+      "titulo": "Garantia de funcionamento de equipamentos",
+      "texto": "Se o arrendamento incluir máquinas ou equipamentos, o ARRENDADOR garante seu funcionamento no ato da entrega, respondendo por vícios ocultos.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Devolução do imóvel no estado de conservação",
+      "texto": "Ao término do contrato, o imóvel será devolvido no mesmo estado de conservação em que foi recebido, ressalvado o desgaste natural decorrente do uso.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Responsabilidade por danos a terceiros",
+      "texto": "O ARRENDATÁRIO responderá por danos causados a terceiros em decorrência de sua atividade no imóvel, isentando o ARRENDADOR.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Notificações e comunicações",
+      "texto": "As comunicações entre as partes serão realizadas por escrito, com aviso de recebimento, considerando‑se válidas as enviadas aos endereços constantes no contrato.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Averbação na matrícula do imóvel",
+      "texto": "O presente contrato deverá ser averbado na matrícula do imóvel no Cartório de Registro de Imóveis, produzindo efeitos contra terceiros a partir da data da averbação.",
+      "aviso": "⚠️ Sem averbação, o contrato não produz efeitos contra terceiros."
+    },
+    {
+      "titulo": "Renovação automática se não houver oposição",
+      "texto": "O contrato será prorrogado automaticamente por igual período se nenhuma das partes se manifestar em contrário até 60 (sessenta) dias antes do término.",
+      "aviso": ""
+    },
+    {
+      "titulo": "Cláusula resolutiva expressa",
+      "texto": "O descumprimento de obrigações essenciais, como pagamento ou conservação, confere à parte inocente o direito de resolver o contrato de pleno direito, independentemente de interpelação judicial.",
+      "aviso": ""
     }
   ]
 }
